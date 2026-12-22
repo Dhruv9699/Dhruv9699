@@ -16,7 +16,7 @@ Right now I am studying backend development and databases, and I am open to othe
 
 ### Projects
 
-**Nextcut** is a salon booking platform. The database stops two people from booking the same time slot.
+**Nextcut** is a salon booking platform. The database stops two people from booking the same time slot. [Click here to view the website](https://nextcut-salon-barber-booking-platfo-henna.vercel.app/)
 
 **RuralPlan** is a college project.
 
@@ -24,6 +24,10 @@ Right now I am studying backend development and databases, and I am open to othe
 
 I am learning Spring Boot and building a full stack app by hand, with PostgreSQL as the database.
 
+### Contact
+
+- [Click here to view my portfolio](https://myportfolio-dhruv-joshi-27.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/dhruv-joshi-961132435)
 ### Contact
 
 LinkedIn: https://www.linkedin.com/in/dhruv-joshi-961132435
