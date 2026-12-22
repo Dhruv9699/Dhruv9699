@@ -1,7 +1,32 @@
 # 💫 About Me:
-## Hi, I'm Dhruv<br><br>I am a 2nd-year Computer Engineering student in Mumbai. I am looking for a software internship in backend development, databases or data.<br><br>I like working with databases and want to build backend systems that handle real data safely.<br><br>### What I know<br><br>- Java and OOP<br>- C and C++<br>- PostgreSQL<br>- HTML and CSS<br>- Data structures and algorithms (medium level, still practising)<br><br>### Projects<br><br>**Nextcut** is a salon booking platform. The database stops two people from booking the same time slot.<br><br>**RuralPlan** is a college project.<br><br>### Right now<br><br>I am learning Spring Boot and building a full stack app by hand, with PostgreSQL as the database.
 
+## Hi, I'm Dhruv
 
+I am a 2nd-year Computer Engineering student in Mumbai. I am looking for a software internship where I can work on real problems with a team.
+
+Right now I am studying backend development and databases, and I am open to other areas of software too.
+
+### What I know
+
+- Java and OOP
+- C and C++
+- PostgreSQL
+- HTML and CSS
+- Data structures and algorithms (medium level, still practising)
+
+### Projects
+
+**Nextcut** is a salon booking platform. The database stops two people from booking the same time slot.
+
+**RuralPlan** is a college project.
+
+### Right now
+
+I am learning Spring Boot and building a full stack app by hand, with PostgreSQL as the database.
+
+### Contact
+
+LinkedIn: https://www.linkedin.com/in/dhruv-joshi-961132435
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dhruvjoshi_05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dhruv-joshi-961132435) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruvjoshi2597@gmail.com) 
 
